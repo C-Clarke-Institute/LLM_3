@@ -1,0 +1,1 @@
+langchain>=1.0.0\nlangchain-openai>=1.0.0\nlangchain-mcp-adapters>=0.1.0\npython-dotenv>=1.0.0\n

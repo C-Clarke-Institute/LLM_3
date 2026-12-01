@@ -1,0 +1,153 @@
+[
+  {
+    "id": "higher-diploma-ai-software-engineering",
+    "name": "Higher Diploma in Advanced AI & Software Engineering",
+    "category": "flagship",
+    "duration_months": 24,
+    "level": "career pathway",
+    "audience": [
+      "school leavers",
+      "after O/L",
+      "after A/L",
+      "beginners"
+    ],
+    "focus_areas": [
+      "software engineering",
+      "full-stack development",
+      "artificial intelligence",
+      "machine learning",
+      "generative AI",
+      "cloud computing",
+      "DevOps",
+      "research",
+      "real-world projects"
+    ],
+    "description": "A 24-month career pathway combining modern AI, production software engineering, research, and real projects.",
+    "credential_note": "The supplied course description states a TVEC-approved degree pathway. Confirm the exact award, awarding body, and entry requirements with the institute.",
+    "url": "https://www.c-clarke.com/higher-diploma-ai-software-engineering.html",
+    "duration_label": "24 months"
+  },
+  {
+    "id": "advanced-ai-software-engineering",
+    "name": "Advanced AI & Software Engineering",
+    "category": "developer program",
+    "duration_months": 12,
+    "level": "beginner to intermediate",
+    "audience": [
+      "school leavers",
+      "students",
+      "aspiring developers",
+      "career changers"
+    ],
+    "focus_areas": [
+      "full-stack development",
+      "generative AI",
+      "machine learning",
+      "cloud computing",
+      "DevOps",
+      "software engineering"
+    ],
+    "description": "Build full-stack engineering foundations, then progress into machine learning, generative AI, cloud, and DevOps.",
+    "credential_note": "The supplied overview describes a 12-month developer program.",
+    "url": "https://www.c-clarke.com/advanced-ai-software-engineering.html",
+    "duration_label": "12 months"
+  },
+  {
+    "id": "ai-solution-developer",
+    "name": "AI Solution Developer",
+    "category": "applied AI program",
+    "duration_months": null,
+    "level": "career focused",
+    "audience": [
+      "Python learners",
+      "developers",
+      "career changers"
+    ],
+    "focus_areas": [
+      "Python",
+      "APIs",
+      "large language models",
+      "LLM applications",
+      "data",
+      "deployment"
+    ],
+    "description": "Learn to design and build practical AI-powered solutions using Python, APIs, LLMs, data, and deployable applications.",
+    "credential_note": "Duration was not specified in the supplied course overview.",
+    "url": "https://www.c-clarke.com/ai-solution-developer.html",
+    "duration_label": "Not specified"
+  },
+  {
+    "id": "artificial-intelligence-machine-learning",
+    "name": "Artificial Intelligence & Machine Learning",
+    "category": "AI specialization",
+    "duration_months": null,
+    "level": "specialist",
+    "audience": [
+      "programmers",
+      "computing students",
+      "aspiring ML engineers"
+    ],
+    "focus_areas": [
+      "machine learning",
+      "deep learning",
+      "computer vision",
+      "natural language processing",
+      "model evaluation",
+      "applied AI"
+    ],
+    "description": "Develop practical skills in machine learning, deep learning, computer vision, NLP, model evaluation, and applied AI.",
+    "credential_note": "Duration and formal entry requirements were not specified in the supplied overview.",
+    "url": "https://www.c-clarke.com/ai-machine-learning.html",
+    "duration_label": "Not specified"
+  },
+  {
+    "id": "istqb-qa-program",
+    "name": "ISTQB QA Program",
+    "category": "specialist track",
+    "duration_months": null,
+    "level": "career focused",
+    "audience": [
+      "aspiring QA engineers",
+      "software testers",
+      "working professionals"
+    ],
+    "focus_areas": [
+      "software quality assurance",
+      "ISTQB",
+      "Playwright",
+      "test automation",
+      "API testing",
+      "CI/CD"
+    ],
+    "description": "A focused pathway into software quality, test engineering, Playwright automation, API testing, and CI/CD.",
+    "credential_note": "Confirm the exact ISTQB exam level, exam fee, and certification arrangements with the institute.",
+    "url": "https://www.c-clarke.com/istqb-program.html",
+    "duration_label": "Not specified"
+  },
+  {
+    "id": "python-pcep-pcap",
+    "name": "Python PCEP & PCAP",
+    "category": "certification pathway",
+    "duration_months": null,
+    "level": "beginner to intermediate",
+    "audience": [
+      "beginners",
+      "Python learners",
+      "students",
+      "career changers"
+    ],
+    "focus_areas": [
+      "Python fundamentals",
+      "procedural programming",
+      "functions",
+      "data structures",
+      "object-oriented programming",
+      "PCEP",
+      "PCAP"
+    ],
+    "description": "Structured preparation for internationally recognized Python Institute certifications, with training and exam guidance.",
+    "credential_note": "The program prepares learners for PCEP and PCAP; confirm exam booking and certification details with the institute.",
+    "url": "https://www.c-clarke.com/python-pcep-pcap.html",
+    "duration_label": "Not specified"
+  }
+]
